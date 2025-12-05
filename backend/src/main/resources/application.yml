@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: investment-tracker
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/investment-tracker}
+      database: ${MONGODB_DATABASE:investment-tracker}
+
+polygon:
+  api-key: ${POLYGON_API_KEY:}
+  base-url: ${POLYGON_BASE_URL:https://api.polygon.io}
+

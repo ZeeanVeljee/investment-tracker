@@ -1,0 +1,19 @@
+# Environment files
+.env
+
+# Database
+*.db
+*.db-journal
+
+# Maven
+target/
+.m2/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
